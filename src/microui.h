@@ -10,6 +10,7 @@
 
 #define MU_VERSION "2.02"
 
+#define MU_COMMANDLIST_ALIGN    sizeof(void *)
 #define MU_COMMANDLIST_SIZE     (256 * 1024)
 #define MU_ROOTLIST_SIZE        32
 #define MU_CONTAINERSTACK_SIZE  32
